@@ -1,9 +1,5 @@
 
 
-/* =================================
-   CAMPUS BITES - MAIN THEME
-================================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -18,9 +14,7 @@ body {
     line-height: 1.7;
 }
 
-/* =================================
-   NAVIGATION BAR
-================================= */
+
 
 header {
     background-color: #10291f;
@@ -67,9 +61,6 @@ header {
     color: #c4e86b;
 }
 
-/* =================================
-   HERO SECTION
-================================= */
 
 .hero {
     min-height: 570px;
@@ -129,9 +120,7 @@ header {
     transform: translateY(-3px);
 }
 
-/* =================================
-   MAIN TOPIC SECTIONS
-================================= */
+
 
 section:not(.hero) {
     max-width: 1150px;
@@ -150,9 +139,7 @@ section h2 {
     padding-bottom: 12px;
 }
 
-/* =================================
-   INDIVIDUAL TOPIC BOXES
-================================= */
+
 
 .topic-box {
     background-color: #f3f7ee;
@@ -173,9 +160,6 @@ section h2 {
     margin-bottom: 10px;
 }
 
-/* =================================
-   BUTTONS
-================================= */
 
 button {
     background-color: #174832;
@@ -196,9 +180,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* =================================
-   INPUTS
-================================= */
 
 input, select {
     padding: 11px;
@@ -213,9 +194,7 @@ input:focus, select:focus {
     outline: 2px solid #a7cd52;
 }
 
-/* =================================
-   FOOTER
-================================= */
+
 
 footer {
     background-color: #10291f;
@@ -225,9 +204,7 @@ footer {
     margin-top: 60px;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+
 
 @media (max-width: 900px) {
 
@@ -268,7 +245,7 @@ footer {
 }
 
 
-/* VARIABLES TOPIC GRID */
+
 
 .section-tag {
     color: #729b36;
@@ -356,7 +333,7 @@ footer {
     border-radius: 8px;
 }
 
-/* MODULE 4: EVENT HANDLING */
+
 
 #triggers .topic-box button {
     margin: 6px 4px 0 0;
@@ -366,7 +343,7 @@ footer {
     transform: translateY(-2px);
 }
 
-/* MODULE 5: POPUP BOXES */
+
 
 #popups .topic-box {
     min-height: 190px;
@@ -376,7 +353,7 @@ footer {
     margin-top: 15px;
 }
 
-/* MODULE 6: FOOD MENU AND SHOPPING CART */
+
 
 .menu-search {
     margin-bottom: 25px;
@@ -473,7 +450,7 @@ footer {
     }
 }
 
-/* SHOPPING CART ITEM ALIGNMENT */
+
 
 .cart-item {
     display: flex;
@@ -508,7 +485,7 @@ footer {
     text-align: center;
 }
 
-/* FINAL WEBSITE POLISH */
+
 
 html {
     scroll-behavior: smooth;

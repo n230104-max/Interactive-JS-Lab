@@ -1,7 +1,4 @@
 
-/* MODULE 1: VARIABLES AND SCOPE */
-
-// 1. Variable Declaration
 function showVariableDemo() {
 
     var foodItem = "Chicken Biryani";
@@ -15,7 +12,7 @@ function showVariableDemo() {
     console.log("Total:", price * quantity);
 }
 
-// 2. Global Scope
+
 let canteenName = "Campus Bites";
 
 function showGlobalDemo() {
@@ -24,7 +21,7 @@ function showGlobalDemo() {
     console.log("Canteen Name:", canteenName);
 }
 
-// 3. Function Scope
+
 function showFunctionDemo() {
 
     function calculateBill() {
@@ -35,7 +32,7 @@ function showFunctionDemo() {
     calculateBill();
 }
 
-// 4. Block Scope
+
 function showBlockDemo() {
 
     if (true) {
@@ -48,7 +45,7 @@ function showBlockDemo() {
     }
 }
 
-// 5. Lexical Scope
+
 function showLexicalDemo() {
 
     function cart() {
@@ -65,14 +62,12 @@ function showLexicalDemo() {
     cart();
 }
 
-/* MODULE 2: JAVASCRIPT FUNCTIONS */
 
-// 1. Function Declaration
 function declarationDemo() {
 
     console.log("FUNCTION DECLARATION");
 
-    // Function with parameters and return value
+    
     function calculateBill(price, quantity) {
         return price * quantity;
     }
@@ -81,14 +76,13 @@ function declarationDemo() {
 
     console.log("Bill with parameters:", bill);
 
-    // Function without parameters
     function welcome() {
         console.log("Welcome to Campus Bites!");
     }
 
     welcome();
 
-    // Function without return value
+    
     function showMessage() {
         console.log("Order details displayed successfully");
     }
@@ -97,7 +91,7 @@ function declarationDemo() {
 }
 
 
-// 2. Function Expression
+
 function expressionDemo() {
 
     console.log("FUNCTION EXPRESSION");
@@ -110,7 +104,7 @@ function expressionDemo() {
 }
 
 
-// 3. Arrow Function
+
 function arrowDemo() {
 
     console.log("ARROW FUNCTION");
@@ -122,7 +116,7 @@ function arrowDemo() {
 }
 
 
-// 4. Anonymous Function as Event Callback
+
 document.getElementById("anonymousButton")
     .addEventListener("click", function() {
 
@@ -132,7 +126,7 @@ document.getElementById("anonymousButton")
     });
 
 
-// 5. IIFE
+
 function iifeDemo() {
 
     console.log("IIFE DEMONSTRATION");
@@ -143,9 +137,7 @@ function iifeDemo() {
 
 }
 
-/* MODULE 3: JAVASCRIPT EVENTS */
 
-// 1. MOUSE EVENTS
 const mouseArea = document.getElementById("mouseDemoArea");
 
 mouseArea.addEventListener("click", function () {
@@ -181,7 +173,7 @@ function testMouseEvents() {
 }
 
 
-// 2. KEYBOARD EVENTS
+
 const keyboardInput = document.getElementById("keyboardDemoInput");
 
 keyboardInput.addEventListener("keydown", function (event) {
@@ -198,7 +190,7 @@ function testKeyboardEvents() {
 }
 
 
-// 3. FORM EVENTS
+
 const demoForm = document.getElementById("eventDemoForm");
 const customerNameInput = document.getElementById("eventCustomerName");
 const foodChoice = document.getElementById("eventFoodChoice");
@@ -228,7 +220,7 @@ demoForm.addEventListener("submit", function (event) {
 });
 
 
-// 4. WINDOW AND DOCUMENT EVENTS
+
 window.addEventListener("load", function () {
     console.log("Window Load Event: Page completely loaded.");
 });
@@ -250,16 +242,14 @@ function testWindowEvents() {
     console.log("Resize or scroll the browser to test these events.");
 }
 
-/* MODULE 4: EVENT HANDLING AND TRIGGERS */
 
-// 1. INLINE EVENT HANDLING
 function inlineEventDemo() {
     console.log("INLINE EVENT HANDLING");
     console.log("Event handled directly inside the HTML element.");
 }
 
 
-// 2. DOM EVENT PROPERTY
+
 const domEventButton = document.getElementById("domEventButton");
 
 domEventButton.onclick = function () {
@@ -268,7 +258,7 @@ domEventButton.onclick = function () {
 };
 
 
-// 3. ADD EVENT LISTENER AND REMOVE EVENT LISTENER
+
 const listenerButton = document.getElementById("listenerButton");
 const removeListenerButton = document.getElementById("removeListenerButton");
 
@@ -286,7 +276,7 @@ removeListenerButton.addEventListener("click", function () {
 });
 
 
-// 4. PROGRAMMATIC EVENT TRIGGER
+
 const autoClickButton = document.getElementById("autoClickButton");
 
 autoClickButton.addEventListener("click", function () {
@@ -299,7 +289,7 @@ function triggerEventDemo() {
 }
 
 
-// 5. CUSTOM EVENT
+
 document.addEventListener("cartUpdated", function (event) {
     console.log("CUSTOM EVENT RECEIVED");
     console.log("Food Item:", event.detail.food);
@@ -319,9 +309,7 @@ function generateCustomEvent() {
     console.log("CUSTOM EVENT DISPATCHED");
 }
 
-/* MODULE 5: JAVASCRIPT POPUP BOXES */
 
-// 1. ALERT BOX
 function showAlertDemo() {
     alert("Welcome to Campus Bites!");
 
@@ -330,7 +318,7 @@ function showAlertDemo() {
 }
 
 
-// 2. CONFIRM BOX
+
 function showConfirmDemo() {
     let response = confirm("Do you want to place your food order?");
 
@@ -344,7 +332,7 @@ function showConfirmDemo() {
 }
 
 
-// 3. PROMPT BOX
+
 function showPromptDemo() {
     let customerName = prompt("Please enter your name:");
 
@@ -357,12 +345,10 @@ function showPromptDemo() {
     }
 }
 
-/* MODULE 6: FOOD MENU AND SHOPPING CART */
 
-// Shopping cart storage
 const cart = [];
 
-// 1. ADD FOOD TO CART
+
 function addToCart(foodName, price) {
 
     const existingItem = cart.find(item => item.name === foodName);
@@ -382,7 +368,7 @@ function addToCart(foodName, price) {
 }
 
 
-// 2. DISPLAY CART ITEMS
+
 function displayCart() {
 
     const cartItems = document.getElementById("cartItems");
@@ -424,7 +410,7 @@ function displayCart() {
 }
 
 
-// 3. CHANGE ITEM QUANTITY
+
 function changeQuantity(index, change) {
 
     cart[index].quantity += change;
@@ -439,7 +425,7 @@ function changeQuantity(index, change) {
 }
 
 
-// 4. REMOVE ITEM FROM CART
+
 function removeCartItem(index) {
 
     console.log(cart[index].name + " removed from cart.");
@@ -450,7 +436,7 @@ function removeCartItem(index) {
 }
 
 
-// 5. CALCULATE BILL USING FUNCTION DECLARATION
+
 function calculateSubtotal() {
 
     let subtotal = 0;
@@ -463,19 +449,19 @@ function calculateSubtotal() {
 }
 
 
-// 6. GST USING FUNCTION EXPRESSION
+
 const calculateGST = function(amount) {
     return amount * 0.05;
 };
 
 
-// 7. DISCOUNT USING ARROW FUNCTION
+
 const calculateDiscount = (amount) => {
     return amount >= 300 ? amount * 0.10 : 0;
 };
 
 
-// 8. DISPLAY FINAL BILL
+
 function calculateBill() {
 
     const subtotal = calculateSubtotal();
@@ -496,7 +482,7 @@ function calculateBill() {
 }
 
 
-// 9. SEARCH FOOD ITEMS
+
 document.getElementById("foodSearch").addEventListener("input", function() {
 
     const searchValue = this.value.toLowerCase();
@@ -514,7 +500,7 @@ document.getElementById("foodSearch").addEventListener("input", function() {
 });
 
 
-// 10. PLACE ORDER
+
 function placeOrder() {
 
     if (cart.length === 0) {
