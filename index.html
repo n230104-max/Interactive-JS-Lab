@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | Interactive JavaScript Lab</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                CAMPUS<span>BITES.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#variables">Variables</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#triggers">Triggers</a></li>
+                <li><a href="#popups">Popups</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <p>WELCOME TO OUR DIGITAL CAMPUS</p>
+
+            <h1>Smart Food.<br>Smart <span>Ordering.</span></h1>
+
+            <p>
+                Explore JavaScript concepts through an interactive
+                campus canteen ordering experience.
+            </p>
+
+            <a href="#variables" class="hero-btn">
+                Explore Our Lab →
+            </a>
+        </section>
+
+        
+
+<section id="variables">
+
+    <p class="section-tag">MODULE 01</p>
+
+    <h2>JavaScript Variables & Scope</h2>
+
+    <p class="section-description">
+        Understand variable declarations and how scope
+        controls access to variables in JavaScript.
+    </p>
+
+    <div class="topic-grid">
+
+        <div class="topic-box">
+            <span class="card-number">01</span>
+            <h3>Variable Declarations</h3>
+            <p>Demonstration of var, let and const.</p>
+            <button onclick="showVariableDemo()">
+                Explore Variables
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">02</span>
+            <h3>Global Scope</h3>
+            <p>Variables accessible throughout their script scope.</p>
+            <button onclick="showGlobalDemo()">
+                Test Global Scope
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">03</span>
+            <h3>Function Scope</h3>
+            <p>Variables accessible only inside their function.</p>
+            <button onclick="showFunctionDemo()">
+                Test Function Scope
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">04</span>
+            <h3>Block Scope</h3>
+            <p>Understand let and const inside a block.</p>
+            <button onclick="showBlockDemo()">
+                Test Block Scope
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">05</span>
+            <h3>Lexical Scope</h3>
+            <p>Understand how inner functions access outer variables.</p>
+            <button onclick="showLexicalDemo()">
+                Test Lexical Scope
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="functions">
+
+    <p class="section-tag">MODULE 02</p>
+
+    <h2>JavaScript Functions</h2>
+
+    <p class="section-description">
+        Explore different types of functions and understand
+        parameters and return values in JavaScript.
+    </p>
+
+    <div class="topic-grid">
+
+        <div class="topic-box">
+            <span class="card-number">01</span>
+            <h3>Function Declaration</h3>
+            <p>A function created using the function keyword.</p>
+            <button onclick="declarationDemo()">
+                Execute Function Declaration
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">02</span>
+            <h3>Function Expression</h3>
+            <p>A function assigned to a variable.</p>
+            <button onclick="expressionDemo()">
+                Execute Function Expression
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">03</span>
+            <h3>Arrow Function</h3>
+            <p>A shorter syntax for writing functions.</p>
+            <button onclick="arrowDemo()">
+                Execute Arrow Function
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">04</span>
+            <h3>Anonymous Function</h3>
+            <p>A function without a declared name, used as a callback.</p>
+            <button id="anonymousButton">
+                Execute Anonymous Function
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">05</span>
+            <h3>IIFE</h3>
+            <p>A function that executes immediately after definition.</p>
+            <button onclick="iifeDemo()">
+                Execute IIFE
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="events">
+    <p class="section-tag">MODULE 03</p>
+    <h2>JavaScript Events</h2>
+    <p class="section-description">
+        Explore how JavaScript responds to mouse actions, keyboard input,
+        form interactions and browser events.
+    </p>
+
+    <div class="topic-grid">
+
+        <div class="topic-box">
+            <span class="card-number">01</span>
+            <h3>Mouse Events</h3>
+            <p>Test click, double-click, mouseover, mouseout, mousedown, mouseup and mousemove.</p>
+            <div id="mouseDemoArea" class="event-area">
+                Interact with this area using your mouse!
+            </div>
+            <button onclick="testMouseEvents()">Test Mouse Events</button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">02</span>
+            <h3>Keyboard Events</h3>
+            <p>Type something below to test keydown and keyup events.</p>
+            <input type="text" id="keyboardDemoInput"
+                   placeholder="Type something here">
+            <button onclick="testKeyboardEvents()">Test Keyboard Events</button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">03</span>
+            <h3>Form Events</h3>
+            <p>Test input, change, focus, blur and submit events.</p>
+
+            <form id="eventDemoForm">
+                <input type="text" id="eventCustomerName"
+                       placeholder="Enter customer name">
+
+                <select id="eventFoodChoice">
+                    <option value="">Select food</option>
+                    <option value="Veg Fried Rice">Veg Fried Rice</option>
+                    <option value="Chicken Biryani">Chicken Biryani</option>
+                    <option value="Masala Dosa">Masala Dosa</option>
+                </select>
+
+                <button type="submit">Submit Demo Form</button>
+            </form>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">04</span>
+            <h3>Window & Document Events</h3>
+            <p>Explore page loading, DOM loading, browser resizing and scrolling.</p>
+            <button onclick="testWindowEvents()">Test Window Events</button>
+        </div>
+
+    </div>
+</section>
+
+
+        
+<section id="triggers">
+    <p class="section-tag">MODULE 04</p>
+    <h2>Event Handling & Triggers</h2>
+    <p class="section-description">
+        Learn how to attach, remove and trigger events using JavaScript.
+    </p>
+
+    <div class="topic-grid">
+
+        <div class="topic-box">
+            <span class="card-number">01</span>
+            <h3>Inline Event Handling</h3>
+            <p>Events can be handled directly inside an HTML element.</p>
+            <button onclick="inlineEventDemo()">
+                Test Inline Event
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">02</span>
+            <h3>DOM Event Property</h3>
+            <p>Assign an event handler using a DOM property.</p>
+            <button id="domEventButton">
+                Test DOM Event
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">03</span>
+            <h3>addEventListener()</h3>
+            <p>Attach an event listener to an HTML element.</p>
+            <button id="listenerButton">
+                Test Event Listener
+            </button>
+            <button id="removeListenerButton">
+                Remove Event Listener
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">04</span>
+            <h3>Programmatic Event Trigger</h3>
+            <p>Trigger an event automatically using JavaScript.</p>
+            <button id="autoClickButton">
+                Original Button
+            </button>
+            <button onclick="triggerEventDemo()">
+                Trigger Event
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">05</span>
+            <h3>Custom Events</h3>
+            <p>Create and dispatch your own custom JavaScript event.</p>
+            <button onclick="generateCustomEvent()">
+                Generate Custom Event
+            </button>
+        </div>
+
+    </div>
+</section>
+
+        
+<section id="popups">
+    <p class="section-tag">MODULE 05</p>
+    <h2>JavaScript Popup Boxes</h2>
+    <p class="section-description">
+        Explore JavaScript alert, confirm and prompt popup methods.
+    </p>
+
+    <div class="topic-grid">
+
+        <div class="topic-box">
+            <span class="card-number">01</span>
+            <h3>Alert Box</h3>
+            <p>Displays an informational message to the user.</p>
+            <button onclick="showAlertDemo()">
+                Test Alert Box
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">02</span>
+            <h3>Confirm Box</h3>
+            <p>Asks the user to confirm or cancel an action.</p>
+            <button onclick="showConfirmDemo()">
+                Test Confirm Box
+            </button>
+        </div>
+
+        <div class="topic-box">
+            <span class="card-number">03</span>
+            <h3>Prompt Box</h3>
+            <p>Accepts customer information through a popup.</p>
+            <button onclick="showPromptDemo()">
+                Test Prompt Box
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section id="menu">
+    <p class="section-tag">MODULE 06</p>
+    <h2>Our Food Menu</h2>
+    <p class="section-description">
+        Choose your favourite campus meals and add them to your cart.
+    </p>
+
+    <div class="menu-search">
+        <input
+            type="text"
+            id="foodSearch"
+            placeholder="Search your favourite food..."
+        >
+    </div>
+
+    <div class="food-grid">
+
+        <div class="food-card">
+            <div class="food-icon">🍚</div>
+            <h3>Veg Fried Rice</h3>
+            <p>Delicious vegetable fried rice.</p>
+            <h4>₹80</h4>
+            <button onclick="addToCart('Veg Fried Rice', 80)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-icon">🍗</div>
+            <h3>Chicken Biryani</h3>
+            <p>Traditional flavourful chicken biryani.</p>
+            <h4>₹150</h4>
+            <button onclick="addToCart('Chicken Biryani', 150)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-icon">🥞</div>
+            <h3>Masala Dosa</h3>
+            <p>Crispy dosa with tasty potato filling.</p>
+            <h4>₹60</h4>
+            <button onclick="addToCart('Masala Dosa', 60)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-icon">🥪</div>
+            <h3>Sandwich</h3>
+            <p>Fresh and delicious vegetable sandwich.</p>
+            <h4>₹50</h4>
+            <button onclick="addToCart('Sandwich', 50)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-icon">🥤</div>
+            <h3>Fresh Juice</h3>
+            <p>Refreshing seasonal fruit juice.</p>
+            <h4>₹40</h4>
+            <button onclick="addToCart('Fresh Juice', 40)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="cart-container">
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cartItems">
+            <p>Your cart is currently empty.</p>
+        </div>
+
+        <div class="bill-details">
+            <p>Subtotal: ₹<span id="subtotal">0</span></p>
+            <p>GST (5%): ₹<span id="gst">0</span></p>
+            <p>Discount: ₹<span id="discount">0</span></p>
+            <h3>Grand Total: ₹<span id="grandTotal">0</span></h3>
+        </div>
+
+        <button onclick="placeOrder()" class="order-btn">
+            Place Your Order
+        </button>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Campus Bites | Interactive JavaScript Lab</p>
+    </footer>
+
+</body>
+</html>
