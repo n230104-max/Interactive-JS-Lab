@@ -632,3 +632,11 @@ if (document.getElementById("particles-js")) {
         "retina_detect": true
     });
 }
+
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.3,
+    scale: 1.05
+});
