@@ -642,9 +642,6 @@ VanillaTilt.init(document.querySelectorAll(".food-card"), {
 });
 
 
-// GSAP Animations
-
-// Animate Home Heading
 gsap.from("#home h1", {
     duration: 1.5,
     y: -30,
@@ -652,7 +649,6 @@ gsap.from("#home h1", {
     ease: "power2.out"
 });
 
-// Animate Food Cards
 gsap.from(".food-card", {
     duration: 1,
     y: 30,
@@ -660,4 +656,10 @@ gsap.from(".food-card", {
     stagger: 0.2,
     ease: "power2.out",
     clearProps: "all"
+});
+
+AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100
 });
