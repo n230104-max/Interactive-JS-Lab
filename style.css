@@ -580,3 +580,56 @@ footer {
     position: relative;
     z-index: 1;
 }
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.food-card {
+    background: #f3f7ed;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #dce5d5;
+}
+
+.food-card h3 {
+    color: #174b35;
+}
+
+.food-card p {
+    color: #777;
+}
+
+.food-card h4 {
+    color: #789b43;
+    font-size: 20px;
+}
+
+.food-card button {
+    background: #174b35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.food-card button:hover {
+    background: #789b43;
+}
+
+@media (max-width: 768px) {
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -542,13 +542,13 @@ if (typewriter) {
     });
 
     writer
-        .typeString('Welcome to Campus Bites! 🍔')
+        .typeString('Welcome to Campus Bites! ')
         .pauseFor(1500)
         .deleteAll()
-        .typeString('Order Your Favourite Food! 🍕')
+        .typeString('Order Your Favourite Food! ')
         .pauseFor(1500)
         .deleteAll()
-        .typeString('Fresh Food, Happy Campus! 🍟')
+        .typeString('Fresh Food, Happy Campus! ')
         .pauseFor(1500)
         .deleteAll()
         .start();
