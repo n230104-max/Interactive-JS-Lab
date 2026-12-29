@@ -530,3 +530,105 @@ function placeOrder() {
     cart.length = 0;
     displayCart();
 }
+
+
+const typewriter = document.getElementById('typewriter');
+
+if (typewriter) {
+    const writer = new Typewriter(typewriter, {
+        loop: true,
+        delay: 60,
+        deleteSpeed: 30
+    });
+
+    writer
+        .typeString('Welcome to Campus Bites! 🍔')
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString('Order Your Favourite Food! 🍕')
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString('Fresh Food, Happy Campus! 🍟')
+        .pauseFor(1500)
+        .deleteAll()
+        .start();
+}
+
+
+
+if (document.getElementById("particles-js")) {
+
+    particlesJS("particles-js", {
+        "particles": {
+            "number": {
+                "value": 60,
+                "density": {
+                    "enable": true,
+                    "value_area": 800
+                }
+            },
+
+            "color": {
+                "value": "#DAA520"
+            },
+
+            "shape": {
+                "type": "circle"
+            },
+
+            "opacity": {
+                "value": 0.6
+            },
+
+            "size": {
+                "value": 3
+            },
+
+            "line_linked": {
+                "enable": true,
+                "distance": 150,
+                "color": "#DAA520",
+                "opacity": 0.3,
+                "width": 1
+            },
+
+            "move": {
+                "enable": true,
+                "speed": 2,
+                "direction": "none",
+                "random": false,
+                "straight": false,
+                "out_mode": "out"
+            }
+        },
+
+        "interactivity": {
+            "detect_on": "canvas",
+            "events": {
+                "onhover": {
+                    "enable": true,
+                    "mode": "grab"
+                },
+                "onclick": {
+                    "enable": true,
+                    "mode": "push"
+                },
+                "resize": true
+            },
+
+            "modes": {
+                "grab": {
+                    "distance": 140,
+                    "line_linked": {
+                        "opacity": 0.8
+                    }
+                },
+                "push": {
+                    "particles_nb": 4
+                }
+            }
+        },
+
+        "retina_detect": true
+    });
+}
